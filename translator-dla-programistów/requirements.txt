@@ -1,0 +1,2 @@
+streamlit==1.52.2
+transformers==4.57.3
